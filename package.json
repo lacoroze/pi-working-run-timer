@@ -1,0 +1,21 @@
+{
+  "name": "pi-working-run-timer",
+  "version": "0.1.0",
+  "description": "Pi extension that shows elapsed agent run time in the Working indicator.",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "timer",
+    "working-indicator"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
